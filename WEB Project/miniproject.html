@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+      /* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+body {
+    background-color: #f4f6f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #222;
+    position: sticky;
+    top: 0;
+}
+
+nav h2 {
+    color: #00bcd4;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #00bcd4;
+}
+
+/* Home Section */
+#home {
+    height: 90vh;
+    background: linear-gradient(to right, #00bcd4, #2196f3);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#home h1 {
+    font-size: 3rem;
+}
+
+#home span {
+    color: #ffeb3b;
+}
+
+#home p {
+    font-size: 1.2rem;
+    margin: 10px 0;
+}
+
+#home button {
+    padding: 10px 25px;
+    border: none;
+    background: #ffeb3b;
+    color: #000;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#home button:hover {
+    background: #fff176;
+}
+
+/* Section Common */
+section {
+    padding: 60px 40px;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2196f3;
+}
+
+/* About */
+#about p {
+    max-width: 700px;
+    margin: auto;
+    text-align: center;
+}
+
+/* Skills */
+#skills ul {
+    max-width: 400px;
+    margin: auto;
+}
+
+#skills li {
+    background: white;
+    margin: 10px 0;
+    padding: 10px;
+    border-left: 5px solid #2196f3;
+    list-style: none;
+}
+
+/* Projects */
+#projects {
+    background: #eef2f5;
+}
+
+.project {
+    background: white;
+    padding: 20px;
+    margin: 15px auto;
+    max-width: 500px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.project h3 {
+    color: #00bcd4;
+}
+
+/* Contact */
+#contact p {
+    text-align: center;
+    margin: 8px 0;
+}
+
+/* Footer */
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+    </style>
+</head>
+<body>
+
+    <nav>
+        <h2>MyPortfolio</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home">
+        <h1>Hello, I'm <span>Sagar Kumar</span></h1>
+        <p>Web Developer | Student</p>
+        <button onclick="showMessage()">Hire Me</button>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a beginner web developer learning HTML, CSS, JavaScript and C programming.
+            I love building simple and useful projects.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>C Programming</li>
+            <li>MS Excel</li>
+        </ul>
+    </section>
+
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="project">
+            <h3>Calculator</h3>
+            <p>Simple calculator using JavaScript</p>
+        </div>
+        <div class="project">
+            <h3>Form Validation</h3>
+            <p>HTML form with JavaScript validation</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: sagar.kumar@rungta.com</p>
+        <p>Phone: +91 9934873510</p>
+    </section>
+
+    <footer>
+        <p>2026 Sagar Kumar</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
